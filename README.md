@@ -18,6 +18,20 @@
 
 目前在 Windows（Python 3.13、Edge / Chrome）上验证。提前装好 Git 和 [uv](https://docs.astral.sh/uv/getting-started/installation/)（`uv` 可自动安装 Python 3.13）。
 
+### 一键安装提示词
+
+在 Windows 上打开要存放项目的目录，把下面这段粘贴到 Codex 或 Antigravity。终端安装完成后，按[第 3 步](#3-加载扩展并配对)在浏览器完成配对。
+
+```text
+请直接在终端安装 ZhiTan MCP。复用当前目录或其 zhitan-mcp 子目录中已有的项目仓库，保留本地改动。如果还没克隆，运行 git clone https://github.com/ZIHAO-WAN/zhitan-mcp.git。
+
+在仓库根目录用 `uv venv --python 3.13 .venv` 创建虚拟环境，已有 Python 3.13 的 .venv 就复用。运行 `uv pip install --python .venv\Scripts\python.exe --require-hashes -r requirements.lock` 安装依赖。
+
+只配置当前客户端。Codex 运行 `.venv\Scripts\python.exe scripts\install_codex.py`，Antigravity 运行 `.venv\Scripts\python.exe scripts\install_antigravity.py`。保持发送功能关闭。
+
+运行 `.venv\Scripts\python.exe scripts\verify_extension_stdio.py` 检查工具是否可用。完成后告诉我 browser-extension 的绝对路径，并提示我刷新客户端、加载扩展、登录 BOSS 直聘并在本机完成配对。
+```
+
 ### 1. 准备环境
 
 ```powershell
