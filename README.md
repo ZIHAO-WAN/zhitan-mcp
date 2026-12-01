@@ -1,4 +1,4 @@
-# ZhiTan: mcp for boss
+# ZhiTan: MCP for Boss
 
 本地运行的 BOSS 直聘 MCP 服务。通过浏览器扩展直接复用日常浏览器里的登录状态，让 Codex、Antigravity、Claude Desktop、Cursor 等支持 MCP 的客户端帮你搜岗位、读 JD、整理候选清单，确认后再发默认招呼。
 
